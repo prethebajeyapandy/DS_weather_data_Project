@@ -1,0 +1,45 @@
+{
+    "coord": {
+        "lon": 78.1167,
+        "lat": 9.9333
+    },
+    "weather": [
+        {
+            "id": 721,
+            "main": "Haze",
+            "description": "haze",
+            "icon": "50d"
+        }
+    ],
+    "base": "stations",
+    "main": {
+        "temp": 30.01,
+        "feels_like": 31.22,
+        "temp_min": 30.01,
+        "temp_max": 30.01,
+        "pressure": 1011,
+        "humidity": 51,
+        "sea_level": 1011,
+        "grnd_level": 994
+    },
+    "visibility": 5000,
+    "wind": {
+        "speed": 6.17,
+        "deg": 40
+    },
+    "clouds": {
+        "all": 40
+    },
+    "dt": 1765357045,
+    "sys": {
+        "type": 1,
+        "id": 9216,
+        "country": "IN",
+        "sunrise": 1765328022,
+        "sunset": 1765369625
+    },
+    "timezone": 19800,
+    "id": 1264521,
+    "name": "Madurai",
+    "cod": 200
+}
